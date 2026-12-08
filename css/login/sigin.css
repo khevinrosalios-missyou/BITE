@@ -1,0 +1,240 @@
+
+:root {
+    --primary: #03045e;
+    --secondary: #0053f3;
+    --accent: #4df6ff;
+    --dark-accent: #242424;
+
+    --background: #f9f9f9;
+    --light-background: #eaf1e7;
+    --white: #ffffff;
+
+    --text: #1c2920;
+    --text-light: #ffffff;
+
+    --border: #dce5d9;
+    --input-border: #cbd8ca;
+    --muted: #7b897d;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: var(--background);
+}
+
+.login-container,
+.signin-container {
+    width: 90%;
+    max-width: 430px;
+    background: var(--white);
+    border-radius: 20px;
+    padding: 45px 40px;
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.10);
+    text-align: center;
+}
+
+.login-container h1 {
+    font-size: 42px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    margin-bottom: 10px;
+    color: var(--primary);
+}
+
+.login-container h1 span:first-child {
+    color: var(--secondary);
+}
+
+.login-container h1 span:last-child {
+    color: var(--primary);
+}
+
+.signin-container h1 {
+    font-size: 40px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    color: var(--primary);
+    margin-bottom: 8px;
+}
+
+.signin-container h1 span {
+    color: var(--secondary);
+}
+
+.subtitle {
+    color: var(--muted);
+    font-size: 14px;
+    margin-bottom: 30px;
+}
+
+.content-container {
+    text-align: left;
+    margin-bottom: 18px;
+}
+
+.content-container label {
+    display: block;
+    color: var(--primary);
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 9px;
+}
+
+.content-container input {
+    width: 100%;
+    height: 50px;
+    padding: 0 16px;
+    border: 2px solid var(--border);
+    border-radius: 12px;
+    background: var(--white);
+    outline: none;
+    font-size: 14px;
+    color: var(--text);
+    transition: 0.3s ease;
+}
+
+.content-container input::placeholder {
+    color: #aab5aa;
+}
+
+.content-container input:hover {
+    border-color: var(--secondary);
+}
+
+.content-container input:focus {
+    border-color: var(--secondary);
+    box-shadow: 0 0 0 4px rgba(0, 83, 243, 0.10);
+}
+
+.login-with-microsoft {
+    margin: 25px 0;
+}
+
+.login-with-microsoft a,
+.microsoft-signin a {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    width: 100%;
+    height: 50px;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    color: var(--text);
+    background: var(--white);
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+.login-with-microsoft img,
+.microsoft-signin img {
+    width: 20px;
+    height: 20px;
+    object-fit: contain;
+}
+
+.login-with-microsoft a:hover,
+.microsoft-signin a:hover {
+    background: #f0f5ff;
+    border-color: var(--secondary);
+}
+
+.login-container button,
+.signin-container button {
+    width: 100%;
+    height: 50px;
+    background: var(--primary);
+    color: var(--white);
+    border: none;
+    border-radius: 12px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.signin-container button {
+    height: 48px;
+    margin-top: 10px;
+}
+
+.login-container button:hover,
+.signin-container button:hover {
+    background: var(--secondary);
+    color: var(--white);
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.12);
+}
+
+.login-container button:active,
+.signin-container button:active {
+    transform: scale(0.98);
+}
+
+.divider {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 25px 0;
+    color: var(--muted);
+    font-size: 12px;
+}
+
+.divider::before,
+.divider::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: var(--border);
+}
+
+.microsoft-signin a {
+    height: 48px;
+}
+
+.register-text,
+.login-text {
+    margin-top: 25px;
+    font-size: 13px;
+    color: var(--muted);
+}
+
+.register-text a,
+.login-text a {
+    color: var(--secondary);
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.register-text a:hover,
+.login-text a:hover {
+    color: var(--primary);
+    text-decoration: underline;
+}
+
+@media (max-width: 480px) {
+    .login-container,
+    .signin-container {
+        padding: 35px 25px;
+    }
+
+    .login-container h1 {
+        font-size: 36px;
+    }
+
+    .signin-container h1 {
+        font-size: 36px;
+    }
+}
