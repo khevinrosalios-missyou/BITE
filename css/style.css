@@ -1,12 +1,18 @@
-
 :root {
-    --green: #03045e;
-    --dark-green: #0053f3;
-    --yellow: #242424;
-    --light-yellow: #4df6ff;
+    --primary: #03045e;
+    --secondary: #0053f3;
+    --accent: #4df6ff;
+    --dark-accent: #242424;
+
     --background: #f9f9f9;
+    --light-background: #eaf1e7;
     --white: #ffffff;
+
     --text: #1c2920;
+    --text-light: #ffffff;
+
+    --border: #dce5d9;
+    --input-border: #cbd8ca;
 }
 
 * {
@@ -28,7 +34,6 @@ body {
     padding-top: 75px;
 }
 
-/* HEADER */
 .landing-header {
     width: 100%;
     height: 75px;
@@ -37,7 +42,7 @@ body {
     justify-content: space-between;
     align-items: center;
     background: var(--background);
-    border-bottom: 1px solid #dce5d9;
+    border-bottom: 1px solid var(--border);
     position: fixed;
     top: 0;
     left: 0;
@@ -51,7 +56,6 @@ body {
     display: block;
 }
 
-/* NAVIGATION */
 .landing-nav ul {
     display: flex;
     align-items: center;
@@ -64,14 +68,14 @@ body {
     display: inline-block;
     background: transparent;
     text-decoration: none;
-    color: var(--dark-green);
+    color: var(--secondary);
     font-size: 14px;
     font-weight: 600;
     transition: color 0.3s;
 }
 
 .landing-nav a:hover {
-    color: var(--green);
+    color: var(--primary);
 }
 
 .landing-nav a::after {
@@ -81,7 +85,7 @@ body {
     bottom: -8px;
     width: 0;
     height: 3px;
-    background: var(--light-yellow);
+    background: var(--accent);
     border-radius: 5px;
     transition: width 0.3s ease;
 }
@@ -92,8 +96,8 @@ body {
 }
 
 .landing-nav li:last-child a {
-    background: var(--yellow);
-    color: var(--white);
+    background: var(--dark-accent);
+    color: var(--text-light);
     padding: 12px 23px;
     border-radius: 25px;
     transition: 0.3s;
@@ -104,10 +108,9 @@ body {
 }
 
 .landing-nav li:last-child a:hover {
-    background: var(--dark-green);
+    background: var(--secondary);
 }
 
-/* SECTIONS */
 .hero-section,
 .about,
 .features,
@@ -116,7 +119,6 @@ body {
     scroll-margin-top: 75px;
 }
 
-/* HERO */
 .hero-section {
     padding: 55px 7%;
     display: flex;
@@ -135,12 +137,12 @@ body {
     font-size: clamp(35px, 4vw, 58px);
     font-weight: 800;
     line-height: 1.15;
-    color: var(--dark-green);
+    color: var(--secondary);
     margin-bottom: 20px;
 }
 
 .intro h1 span {
-    color: var(--green);
+    color: var(--primary);
 }
 
 .intro p {
@@ -153,7 +155,7 @@ body {
 .hero-btn {
     display: inline-block;
     text-decoration: none;
-    background: var(--green);
+    background: var(--primary);
     color: var(--white);
     padding: 14px 27px;
     border-radius: 30px;
@@ -162,10 +164,9 @@ body {
 }
 
 .hero-btn:hover {
-    background: var(--dark-green);
+    background: var(--secondary);
 }
 
-/* HERO IMAGE */
 .intro-img {
     width: 50%;
     height: 380px;
@@ -177,7 +178,7 @@ body {
     content: "";
     position: absolute;
     inset: -15px;
-    background: var(--dark-green);
+    background: var(--secondary);
     border-radius: 45% 55% 8% 45%;
     transform: rotate(-4deg);
     z-index: -1;
@@ -190,7 +191,7 @@ body {
     left: -10px;
     width: 100%;
     height: 100%;
-    border: 8px solid var(--yellow);
+    border: 8px solid var(--dark-accent);
     border-radius: 45% 55% 8% 45%;
     transform: rotate(-4deg);
     z-index: -1;
@@ -203,7 +204,6 @@ body {
     border-radius: 45% 55% 8% 45%;
 }
 
-/* ABOUT */
 .about {
     padding: 65px 9%;
     display: flex;
@@ -220,7 +220,7 @@ body {
 .about-content h2,
 .contact h2 {
     font-size: 30px;
-    color: var(--green);
+    color: var(--primary);
     margin-bottom: 22px;
     letter-spacing: 2px;
 }
@@ -231,7 +231,7 @@ body {
     display: inline-block;
     width: 35px;
     height: 4px;
-    background: var(--light-yellow);
+    background: var(--accent);
     margin-right: 13px;
     vertical-align: middle;
 }
@@ -275,7 +275,7 @@ body {
 }
 
 .features h2 {
-    color: var(--green);
+    color: var(--primary);
     font-size: 30px;
     letter-spacing: 2px;
     margin-bottom: 35px;
@@ -293,7 +293,7 @@ body {
     display: flex;
     align-items: center;
     gap: 22px;
-    background: var(--light-yellow);
+    background: var(--accent);
     border-radius: 18px;
     transition: 0.3s;
 }
@@ -315,7 +315,7 @@ body {
 }
 
 .feature-card h3 {
-    color: var(--dark-green);
+    color: var(--secondary);
     font-size: 18px;
     margin-bottom: 8px;
 }
@@ -324,13 +324,14 @@ body {
     font-size: 14px;
     line-height: 1.5;
 }
+
 .contact {
     padding: 65px 9%;
     display: flex;
     align-items: center;
     justify-content: space-between;
     gap: 60px;
-    background: #eaf1e7;
+    background: var(--light-background);
 }
 
 .contact-info {
@@ -346,7 +347,7 @@ body {
 }
 
 .contact-form h3 {
-    color: var(--dark-green);
+    color: var(--secondary);
     font-size: 23px;
     margin-bottom: 20px;
 }
@@ -361,7 +362,7 @@ body {
 .contact-form textarea {
     width: 100%;
     padding: 14px;
-    border: 1px solid #cbd8ca;
+    border: 1px solid var(--input-border);
     border-radius: 8px;
     background: var(--white);
     font-family: inherit;
@@ -375,13 +376,13 @@ body {
 
 .contact-form input:focus,
 .contact-form textarea:focus {
-    outline: 2px solid var(--dark-green);
+    outline: 2px solid var(--secondary);
     border-color: transparent;
 }
 
 .contact-form button {
     padding: 14px;
-    background: var(--green);
+    background: var(--primary);
     color: var(--white);
     border: none;
     border-radius: 25px;
@@ -392,11 +393,11 @@ body {
 }
 
 .contact-form button:hover {
-    background: var(--dark-green);
+    background: var(--secondary);
 }
 
 .landing-footer {
-    background: var(--dark-green);
+    background: var(--secondary);
     color: var(--white);
     padding: 30px 9%;
     text-align: center;
@@ -413,40 +414,71 @@ body {
 }
 
 @media (max-width: 768px) {
-
     body {
-        padding-top: 115px;
-    }
-
-    .landing-header {
-        min-height: 115px;
-        height: auto;
-        padding: 10px 5%;
-        flex-direction: column;
-        gap: 12px;
+        padding-top: 75px;
     }
 
     html {
-        scroll-padding-top: 115px;
+        scroll-padding-top: 75px;
+    }
+
+    .landing-header {
+        height: 75px;
+        min-height: 75px;
+        padding: 0 4%;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .logo {
+        flex-shrink: 0;
+    }
+
+    .logo img {
+        width: 60px;
+        height: 45px;
+        object-fit: contain;
+    }
+
+    .landing-nav {
+        flex: 1;
+        min-width: 0;
+        overflow-x: auto;
+        scrollbar-width: none;
+    }
+
+    .landing-nav::-webkit-scrollbar {
+        display: none;
+    }
+
+    .landing-nav ul {
+        display: flex;
+        flex-wrap: nowrap;
+        justify-content: flex-end;
+        align-items: center;
+        gap: 13px;
+        width: max-content;
+        margin-left: auto;
+    }
+
+    .landing-nav a {
+        font-size: 11px;
+        white-space: nowrap;
+    }
+
+    .landing-nav li:last-child a {
+        padding: 10px 14px;
     }
 
     .hero-section,
     .about,
     .features,
     .contact {
-        min-height: calc(100svh - 115px);
-        scroll-margin-top: 115px;
+        min-height: calc(100svh - 75px);
+        scroll-margin-top: 75px;
         padding: 40px 6%;
-    }
-
-    .landing-nav ul {
-        flex-wrap: wrap;
-        justify-content: center;
-        gap: 15px;
-    }
-
-    .landing-nav a {
-        font-size: 12px;
     }
 
     .hero-section {
@@ -510,7 +542,6 @@ body {
 }
 
 @media (max-width: 400px) {
-
     .landing-nav ul {
         gap: 10px;
     }
@@ -527,7 +558,6 @@ body {
         gap: 12px;
     }
 }
-
 
 @media (prefers-reduced-motion: reduce) {
     *,
