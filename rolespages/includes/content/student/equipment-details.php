@@ -1,0 +1,2 @@
+<!-- Student equipment details page: shows an item's details and borrow link. -->
+<section class="panel"><div class="profile-row"><div class="large-avatar">▤</div><div><h3>Laptop</h3><p>Computer Equipment · EQ-001</p><span class="status available">Available</span></div></div><p>School laptop available for approved academic activities.</p><p><strong>Available quantity:</strong> 9</p><p><strong>Borrowing requirements:</strong> Submit a request and wait for custodian approval.</p><a class="btn" href="index.php?page=borrow">Request to Borrow</a></section>

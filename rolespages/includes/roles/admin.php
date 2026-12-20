@@ -1,0 +1,43 @@
+<?php
+
+// Shared labels, assets, sidebar links, and page titles for the Admin portal.
+return [
+    'name' => 'Administrator',
+    'roleLabel' => 'ADMINISTRATOR PANEL',
+    'workspaceLabel' => 'SYSTEM ADMINISTRATION',
+    'stylesheet' => 'admin.css',
+    'script' => 'admin.js',
+    'initials' => 'AD',
+    'displayName' => 'Administrator',
+    'accountLabel' => 'Admin Account',
+    'navigation' => [
+        ['heading' => 'OVERVIEW'],
+        ['id' => 'dashboard', 'label' => 'Dashboard', 'icon' => '▦'],
+        ['heading' => 'USER MANAGEMENT'],
+        ['id' => 'users', 'label' => 'User Management', 'icon' => '♙'],
+        ['id' => 'students', 'label' => 'Student Management', 'icon' => '♧'],
+        ['id' => 'custodians', 'label' => 'Custodian Management', 'icon' => '♙'],
+        ['id' => 'roles', 'label' => 'Role Management', 'icon' => '⚙'],
+        ['heading' => 'SYSTEM MONITORING'],
+        ['id' => 'equipment', 'label' => 'Equipment Monitoring', 'icon' => '▤'],
+        ['id' => 'transactions', 'label' => 'Transaction Monitoring', 'icon' => '▣'],
+        ['id' => 'reports', 'label' => 'System Reports', 'icon' => '▥'],
+        ['id' => 'activity-logs', 'label' => 'Activity Logs', 'icon' => '◴'],
+        ['heading' => 'CONFIGURATION'],
+        ['id' => 'settings', 'label' => 'System Settings', 'icon' => '⚙'],
+        ['id' => 'profile', 'label' => 'My Profile', 'icon' => '○'],
+    ],
+    'pages' => [
+        'dashboard' => ['Dashboard', 'Monitor the overall BITE system.'],
+        'users' => ['User Management', 'Manage accounts registered in the system.'],
+        'students' => ['Student Management', 'View and manage student accounts.'],
+        'custodians' => ['Custodian Management', 'Manage authorized custodian accounts.'],
+        'roles' => ['Role Management', 'Manage system roles and access levels.'],
+        'equipment' => ['Equipment Monitoring', 'Monitor all school equipment records.'],
+        'transactions' => ['Transaction Monitoring', 'Monitor borrowing and returning transactions.'],
+        'reports' => ['System Reports', 'Review system-wide reports and summaries.'],
+        'activity-logs' => ['Activity Logs', 'Review important actions performed in BITE.'],
+        'settings' => ['System Settings', 'Manage system-wide configuration.'],
+        'profile' => ['My Profile', 'View administrator account information.'],
+    ],
+];

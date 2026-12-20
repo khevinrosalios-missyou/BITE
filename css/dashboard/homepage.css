@@ -1,0 +1,23 @@
+:root{
+    --primary: #03045e;
+    --secondary: #0053f3;
+    --accent: #4df6ff;
+    --dark-accent: #242424;
+
+    --background: #f9f9f9;
+    --light-background: #eaf1e7;
+    --white: #ffffff;
+
+    --text: #1c2920;
+    --text-light: #ffffff;
+
+}
+header{
+    background-color: var(--white);
+    color: var(--text);
+    padding: 1rem;
+    display:grid;
+    grid-template-columns: 1fr 10% 10%;
+    
+
+}
